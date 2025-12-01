@@ -1,0 +1,8 @@
+title: Services de l’inclusion
+description: Services de l’inclusion
+homepage: https://github.com/gip-inclusion/data-inclusion-schema
+
+schemas:
+  -
+    path: "schemas/v1/service.json"
+    title: "Services de l’inclusion"

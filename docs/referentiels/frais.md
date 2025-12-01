@@ -1,0 +1,4 @@
+| Nom | Label | Description |
+| :- | :- | :- |
+| `gratuit` | Gratuit | L’accès au lieu et/ou à ses services est gratuit |
+| `payant` | Payant | L’accès au lieu et/ou à ses services est payant |

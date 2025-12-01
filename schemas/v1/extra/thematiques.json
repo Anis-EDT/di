@@ -1,0 +1,347 @@
+[
+  {
+    "description": null,
+    "label": "Confirmer son choix de métier",
+    "value": "choisir-un-metier--confirmer-son-choix-de-metier"
+  },
+  {
+    "description": null,
+    "label": "Connaître les opportunités d’emploi",
+    "value": "choisir-un-metier--connaitre-les-opportunites-demploi"
+  },
+  {
+    "description": null,
+    "label": "Découvrir un métier ou un secteur d’activité",
+    "value": "choisir-un-metier--decouvrir-un-metier-ou-un-secteur-dactivite"
+  },
+  {
+    "description": null,
+    "label": "Identifier ses points forts et ses compétences",
+    "value": "choisir-un-metier--identifier-ses-points-forts-et-ses-competences"
+  },
+  {
+    "description": null,
+    "label": "Définir son projet de création d’entreprise",
+    "value": "creer-une-entreprise--definir-son-projet-de-creation-dentreprise"
+  },
+  {
+    "description": null,
+    "label": "Développer son entreprise",
+    "value": "creer-une-entreprise--developper-son-entreprise"
+  },
+  {
+    "description": null,
+    "label": "Structurer son projet de création d’entreprise",
+    "value": "creer-une-entreprise--structurer-son-projet-de-creation-dentreprise"
+  },
+  {
+    "description": null,
+    "label": "Accompagnement aux démarches administratives",
+    "value": "difficultes-administratives-ou-juridiques--accompagnement-aux-demarches-administratives"
+  },
+  {
+    "description": null,
+    "label": "Accompagnement pour l’accès à la citoyenneté",
+    "value": "difficultes-administratives-ou-juridiques--accompagnement-pour-lacces-a-la-citoyennete"
+  },
+  {
+    "description": null,
+    "label": "Accompagnement pour l’accès aux droits",
+    "value": "difficultes-administratives-ou-juridiques--accompagnement-pour-lacces-aux-droits"
+  },
+  {
+    "description": null,
+    "label": "Bénéficier d’une mesure d’accompagnement adapté",
+    "value": "difficultes-administratives-ou-juridiques--beneficier-dune-mesure-daccompagnement-adapte"
+  },
+  {
+    "description": null,
+    "label": "Connaître ses droits face à une discrimination",
+    "value": "difficultes-administratives-ou-juridiques--connaitre-ses-droits-face-a-une-discrimination"
+  },
+  {
+    "description": null,
+    "label": "Prendre en compte une problématique judiciaire",
+    "value": "difficultes-administratives-ou-juridiques--prendre-en-compte-une-problematique-judiciaire"
+  },
+  {
+    "description": null,
+    "label": "Acquérir une autonomie budgétaire",
+    "value": "difficultes-financieres--acquerir-une-autonomie-budgetaire"
+  },
+  {
+    "description": null,
+    "label": "Améliorer sa gestion budgétaire",
+    "value": "difficultes-financieres--ameliorer-sa-gestion-budgetaire"
+  },
+  {
+    "description": null,
+    "label": "Mettre en place une mesure de protection financière",
+    "value": "difficultes-financieres--mettre-en-place-une-mesure-de-protection-financiere"
+  },
+  {
+    "description": null,
+    "label": "Prévenir une dégradation de la situation financière",
+    "value": "difficultes-financieres--prevenir-une-degradation-de-la-situation-financiere"
+  },
+  {
+    "description": null,
+    "label": "Situation d’endettement ou de surendettement",
+    "value": "difficultes-financieres--situation-dendettement-surendettement"
+  },
+  {
+    "description": null,
+    "label": "Aide ménagère",
+    "value": "equipement-et-alimentation--aide-menagere"
+  },
+  {
+    "description": null,
+    "label": "Alimentation",
+    "value": "equipement-et-alimentation--alimentation"
+  },
+  {
+    "description": null,
+    "label": "Électroménager",
+    "value": "equipement-et-alimentation--electromenager"
+  },
+  {
+    "description": null,
+    "label": "Habillement",
+    "value": "equipement-et-alimentation--habillement"
+  },
+  {
+    "description": null,
+    "label": "Garde d’enfants",
+    "value": "famille--garde-denfants"
+  },
+  {
+    "description": null,
+    "label": "Prise en charge d’une personne dépendante",
+    "value": "famille--prise-en-charge-personne-dependante"
+  },
+  {
+    "description": null,
+    "label": "Soutien à la parentalité et à l’éducation",
+    "value": "famille--soutien-a-la-parentalite-et-a-leducation"
+  },
+  {
+    "description": null,
+    "label": "Soutien aux aidants",
+    "value": "famille--soutien-aidants"
+  },
+  {
+    "description": null,
+    "label": "Surmonter les conflits liés à la séparation ou à la violence",
+    "value": "famille--surmonter-conflits-separation-violence"
+  },
+  {
+    "description": null,
+    "label": "Maîtriser le calcul",
+    "value": "lecture-ecriture-calcul--maitriser-le-calcul"
+  },
+  {
+    "description": null,
+    "label": "Maîtriser le français",
+    "value": "lecture-ecriture-calcul--maitriser-le-francais"
+  },
+  {
+    "description": null,
+    "label": "Acheter un logement",
+    "value": "logement-hebergement--acheter-un-logement"
+  },
+  {
+    "description": null,
+    "label": "Changer de logement",
+    "value": "logement-hebergement--changer-de-logement"
+  },
+  {
+    "description": null,
+    "label": "Louer un logement",
+    "value": "logement-hebergement--louer-un-logement"
+  },
+  {
+    "description": null,
+    "label": "Rechercher une solution d’hébergement temporaire",
+    "value": "logement-hebergement--rechercher-une-solution-dhebergement-temporaire"
+  },
+  {
+    "description": null,
+    "label": "Réduire les impayés de loyer",
+    "value": "logement-hebergement--reduire-les-impayes-de-loyer"
+  },
+  {
+    "description": null,
+    "label": "Se maintenir dans le logement",
+    "value": "logement-hebergement--se-maintenir-dans-le-logement"
+  },
+  {
+    "description": null,
+    "label": "S’informer sur les démarches liées à l’accès au logement",
+    "value": "logement-hebergement--sinformer-sur-les-demarches-liees-a-lacces-au-logement"
+  },
+  {
+    "description": null,
+    "label": "Accéder à un véhicule",
+    "value": "mobilite--acceder-a-un-vehicule"
+  },
+  {
+    "description": null,
+    "label": "Entretenir et réparer son véhicule",
+    "value": "mobilite--entretenir-reparer-son-vehicule"
+  },
+  {
+    "description": null,
+    "label": "Être accompagné dans son parcours mobilité",
+    "value": "mobilite--etre-accompagne-dans-son-parcours-mobilite"
+  },
+  {
+    "description": null,
+    "label": "Financer ma mobilité",
+    "value": "mobilite--financer-ma-mobilite"
+  },
+  {
+    "description": null,
+    "label": "Utiliser des services de mobilité douce, partagée ou collective",
+    "value": "mobilite--mobilite-douce-partagee-collective"
+  },
+  {
+    "description": null,
+    "label": "Préparer un permis",
+    "value": "mobilite--preparer-un-permis"
+  },
+  {
+    "description": null,
+    "label": "Accéder à des services en ligne",
+    "value": "numerique--acceder-a-des-services-en-ligne"
+  },
+  {
+    "description": null,
+    "label": "Accéder à une connexion Internet",
+    "value": "numerique--acceder-a-une-connexion-internet"
+  },
+  {
+    "description": null,
+    "label": "Acquérir un équipement",
+    "value": "numerique--acquerir-un-equipement"
+  },
+  {
+    "description": null,
+    "label": "Maîtriser les fondamentaux du numérique",
+    "value": "numerique--maitriser-les-fondamentaux-du-numerique"
+  },
+  {
+    "description": null,
+    "label": "Développer son réseau",
+    "value": "preparer-sa-candidature--developper-son-reseau"
+  },
+  {
+    "description": null,
+    "label": "Organiser ses démarches de recherche d’emploi",
+    "value": "preparer-sa-candidature--organiser-ses-demarches-de-recherche-demploi"
+  },
+  {
+    "description": null,
+    "label": "Réaliser un CV et/ou une lettre de motivation",
+    "value": "preparer-sa-candidature--realiser-un-cv-et-ou-une-lettre-de-motivation"
+  },
+  {
+    "description": null,
+    "label": "Valoriser ses compétences",
+    "value": "preparer-sa-candidature--valoriser-ses-competences"
+  },
+  {
+    "description": null,
+    "label": "Activités sportives et culturelles",
+    "value": "remobilisation--activites-sportives-et-culturelles"
+  },
+  {
+    "description": null,
+    "label": "Bénévolat et action citoyenne",
+    "value": "remobilisation--benevolat-action-citoyenne"
+  },
+  {
+    "description": null,
+    "label": "Bien-être et confiance en soi",
+    "value": "remobilisation--bien-etre-confiance-en-soi"
+  },
+  {
+    "description": null,
+    "label": "Lien social",
+    "value": "remobilisation--lien-social"
+  },
+  {
+    "description": null,
+    "label": "Accès aux soins",
+    "value": "sante--acces-aux-soins"
+  },
+  {
+    "description": null,
+    "label": "Addictions",
+    "value": "sante--addictions"
+  },
+  {
+    "description": null,
+    "label": "Constituer un dossier MDPH pour invalidité",
+    "value": "sante--constituer-un-dossier-mdph-invalidite"
+  },
+  {
+    "description": null,
+    "label": "Santé mentale",
+    "value": "sante--sante-mentale"
+  },
+  {
+    "description": null,
+    "label": "Santé sexuelle",
+    "value": "sante--sante-sexuelle"
+  },
+  {
+    "description": null,
+    "label": "Monter son dossier de formation",
+    "value": "se-former--monter-son-dossier-de-formation"
+  },
+  {
+    "description": null,
+    "label": "Trouver sa formation",
+    "value": "se-former--trouver-sa-formation"
+  },
+  {
+    "description": null,
+    "label": "Connaître les opportunités d’emploi à l’étranger",
+    "value": "souvrir-a-linternational--connaitre-les-opportunites-demploi-a-letranger"
+  },
+  {
+    "description": null,
+    "label": "S’informer sur les aides pour travailler à l’étranger",
+    "value": "souvrir-a-linternational--sinformer-sur-les-aides-pour-travailler-a-letranger"
+  },
+  {
+    "description": null,
+    "label": "S’organiser suite à son retour en France",
+    "value": "souvrir-a-linternational--sorganiser-suite-a-son-retour-en-france"
+  },
+  {
+    "description": null,
+    "label": "Convaincre un recruteur en entretien",
+    "value": "trouver-un-emploi--convaincre-un-recruteur-en-entretien"
+  },
+  {
+    "description": null,
+    "label": "Faire des candidatures spontanées",
+    "value": "trouver-un-emploi--faire-des-candidatures-spontanees"
+  },
+  {
+    "description": null,
+    "label": "Maintien dans l’emploi",
+    "value": "trouver-un-emploi--maintien-dans-lemploi"
+  },
+  {
+    "description": null,
+    "label": "Répondre à des offres d’emploi",
+    "value": "trouver-un-emploi--repondre-a-des-offres-demploi"
+  },
+  {
+    "description": null,
+    "label": "Suivre ses candidatures et relancer les employeurs",
+    "value": "trouver-un-emploi--suivre-ses-candidatures-et-relancer-les-employeurs"
+  }
+]

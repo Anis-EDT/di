@@ -1,0 +1,12 @@
+[
+  {
+    "description": "L’accès au lieu et/ou à ses services est gratuit",
+    "label": "Gratuit",
+    "value": "gratuit"
+  },
+  {
+    "description": "L’accès au lieu et/ou à ses services est payant",
+    "label": "Payant",
+    "value": "payant"
+  }
+]
